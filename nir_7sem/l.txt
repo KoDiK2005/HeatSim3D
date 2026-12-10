@@ -1,0 +1,1125 @@
+Rc files read:
+  /etc/LatexMk
+  latexmkrc
+Latexmk: This is Latexmk, John Collins, 31 Jan. 2024. Version 4.83.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex -interaction=nonstopmode  -recorder  "Thesis.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Thesis.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(./disser.cls
+Document Class: disser 2017/03/03 1.4.1 Document class for dissertations
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/extsizes/size14.clo)
+(/usr/share/texlive/texmf-dist/tex/latex/base/exscale.sty) (./titledefs.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/cmap/cmap.sty)) (./VolSU.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)<<t2a.cmap>>)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+(/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/makecell/makecell.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-dm.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.dbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.dbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-compat.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-natbib.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-standard.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.cbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/numeric-comp.cbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.sty
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.def)
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+)
+
+LaTeX Warning: Unused global option(s):
+    [substylefile].
+
+(./Thesis.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/russian-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/english-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx))
+No file Thesis.bbl.
+(./Title.tex)<<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-
+super-t2a.enc}]
+No file Thesis.toc.
+[2] (./Intro.tex
+
+LaTeX Warning: Citation 'krainov2016' on page 3 undefined on input line 4.
+
+
+LaTeX Warning: Citation 'chichko2013mathematical' on page 3 undefined on input 
+line 5.
+
+
+LaTeX Warning: Citation 'kolgan1975finite' on page 3 undefined on input line 8.
+
+
+
+LaTeX Warning: Citation 'stroustrup1986overview' on page 3 undefined on input l
+ine 11.
+
+
+LaTeX Warning: Citation 'python2021python' on page 3 undefined on input line 12
+.
+
+
+Underfull \hbox (badness 3199) in paragraph at lines 10--16
+[]\T2A/cmr/m/n/14.4 В преды^^?ду^^?щем се^^?мест^^?ре был раз^^?ра^^?бо^^?тан п
+ро^^?грамм^^?ный ком^^?плекс
+
+LaTeX Warning: Citation 'dagum1998openmp' on page 3 undefined on input line 19.
+
+
+
+LaTeX Warning: Citation 'chandra2001parallel' on page 3 undefined on input line
+ 20.
+
+[3]
+Underfull \hbox (badness 1852) in paragraph at lines 24--26
+[]\T2A/cmr/m/n/14.4 Целью ра^^?бо^^?ты яв^^?ля^^?ет^^?ся раз^^?ра^^?бот^^?ка и 
+ис^^?сле^^?до^^?ва^^?ние па^^?рал^^?лель^^?ной
+) (./Chapter1.tex [4] [5]
+
+LaTeX Warning: Citation 'СЃРµСЂРіРёРµРЅРєРѕ2004РёСЃСЃР»РµРґРѕРІР°РЅРёРµ' on pag
+e 6 undefined on input line 9.
+
+
+Underfull \hbox (badness 6910) in paragraph at lines 7--10
+[]\T2A/cmr/m/n/14.4 Рассматривается од^^?но^^?род^^?ное изо^^?троп^^?ное твјр^^
+?дое те^^?ло в фор^^?ме
+
+Underfull \hbox (badness 1400) in paragraph at lines 7--10
+\T2A/cmr/m/n/14.4 ку^^?ба $\OT1/cmr/m/n/14.4 
+ = [0\OML/cmm/m/it/14.4 ; L\OT1/cmr/m/n/14.4 ][]$ \T2A/cmr/m/n/14.4 с дли^^?ной
+ реб^^?ра $\OML/cmm/m/it/14.4 L \OT1/cmr/m/n/14.4 = 1$ \T2A/cmr/m/n/14.4 м. При
+ от^^?сут^^?ствии внут^^?
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--10
+\T2A/cmr/m/n/14.4 рен^^?них ис^^?точ^^?ни^^?ков теп^^?ла рас^^?пре^^?де^^?ле^^?
+ние тем^^?пе^^?ра^^?ту^^?ры $\OML/cmm/m/it/14.4 T\OT1/cmr/m/n/14.4 (\OML/cmm/m/
+it/14.4 x; y; z; t\OT1/cmr/m/n/14.4 )$
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--10
+\T2A/cmr/m/n/14.4 в нјм под^^?чи^^?ня^^?ет^^?ся урав^^?не^^?нию теп^^?ло^^?про^
+^?вод^^?но^^?сти Фу^^?рье-^^?Кирх^^?го^^?
+
+LaTeX Warning: Citation 'vlasov2004research' on page 6 undefined on input line 
+17.
+
+
+LaTeX Warning: Reference `eq:heat' on page 6 undefined on input line 20.
+
+
+LaTeX Warning: Citation 'luo2010effect' on page 6 undefined on input line 20.
+
+
+LaTeX Warning: Citation 'РґРёСЂРёС…Р»РµСЂРµС€РµРЅРёРё' on page 6 undefined on i
+nput line 27.
+
+[6]
+
+LaTeX Warning: Citation 'kolgan1975finite' on page 7 undefined on input line 43
+.
+
+
+LaTeX Warning: Citation 'dubey2015stability' on page 7 undefined on input line 
+50.
+
+
+LaTeX Warning: Reference `eq:stab' on page 7 undefined on input line 58.
+
+
+LaTeX Warning: Reference `eq:stab' on page 7 undefined on input line 59.
+
+[7]
+
+LaTeX Warning: Citation 'dagum1998openmp' on page 8 undefined on input line 71.
+
+
+
+LaTeX Warning: Citation 'chandra2001parallel' on page 8 undefined on input line
+ 76.
+
+
+LaTeX Warning: Citation 'antonov2009openmp' on page 8 undefined on input line 8
+1.
+
+[8]
+
+LaTeX Warning: Citation 'antonov2009openmp' on page 9 undefined on input line 9
+2.
+
+
+LaTeX Warning: Citation 'chandra2001parallel' on page 9 undefined on input line
+ 100.
+
+[9]
+
+LaTeX Warning: Citation 'amdahl1967validity' on page 10 undefined on input line
+ 126.
+
+[10]
+
+LaTeX Warning: Reference `eq:ftcs' on page 11 undefined on input line 137.
+
+
+LaTeX Warning: Citation 'РєСѓРґСѓС…РѕРІ2014РѕСЃРѕР±РµРЅРЅРѕСЃС‚Рё' on page 11 u
+ndefined on input line 141.
+
+) (./Chapter2.tex [11]
+
+LaTeX Warning: Reference `eq:ftcs' on page 12 undefined on input line 9.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--27
+[]\T2A/cmr/m/n/14.4 Температурное по^^?ле хра^^?нит^^?ся в од^^?но^^?мер^^?ном 
+мас^^?си^^?ве
+
+Underfull \hbox (badness 1960) in paragraph at lines 23--27
+\T2A/cmr/m/n/14.4 ѕstd::vector<double>ї дли^^?ны $\OML/cmm/m/it/14.4 N[]N[]N[]$
+\T2A/cmr/m/n/14.4 . Уз^^?лу с ин^^?дек^^?са^^?ми $\OT1/cmr/m/n/14.4 (\OML/cmm/m
+/it/14.4 i; j; k\OT1/cmr/m/n/14.4 )$ \T2A/cmr/m/n/14.4 со^^?от^^?
+[12] [13]
+
+LaTeX Warning: Citation 'chandra2001parallel' on page 14 undefined on input lin
+e 71.
+
+[14] [15{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+
+LaTeX Warning: Citation 'bisong2019matplotlib' on page 16 undefined on input li
+ne 107.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--112
+[]\T2A/cmr/m/n/14.4 Для под^^?го^^?тов^^?ки ре^^?зуль^^?та^^?тов к от^^?чј^^?ту
+ на Python на^^?пи^^?сан
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--112
+\T2A/cmr/m/n/14.4 мо^^?дуль ѕreport_plots.pyї, в ко^^?то^^?ром ис^^?поль^^?зу^^
+?ет^^?ся биб^^?лио^^?те^^?ка
+[16]) (./Chapter3.tex [17]
+
+LaTeX Warning: Reference `eq:analytic' on page 18 undefined on input line 12.
+
+
+LaTeX Warning: Reference `fig:validation' on page 18 undefined on input line 14
+.
+
+
+LaTeX Warning: Reference `eq:analytic' on page 18 undefined on input line 14.
+
+
+LaTeX Warning: Reference `fig:validation' on page 18 undefined on input line 14
+.
+
+
+LaTeX Warning: Reference `fig:validation' on page 18 undefined on input line 14
+.
+
+[18]
+
+LaTeX Warning: Reference `eq:stab' on page 19 undefined on input line 25.
+
+
+LaTeX Warning: Reference `tab:conv' on page 19 undefined on input line 25.
+
+[19 <./fig/validation.pdf>]
+
+LaTeX Warning: Reference `eq:ftcs' on page 20 undefined on input line 43.
+
+[20] (/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd)
+
+LaTeX Warning: Reference `eq:speedup' on page 21 undefined on input line 57.
+
+
+LaTeX Warning: Reference `tab:bench' on page 21 undefined on input line 61.
+
+[21]
+
+LaTeX Warning: Reference `fig:speedup' on page 22 undefined on input line 78.
+
+
+LaTeX Warning: Reference `fig:speedup' on page 22 undefined on input line 78.
+
+
+LaTeX Warning: Reference `fig:speedup' on page 22 undefined on input line 78.
+
+[22] [23 <./fig/fig_speedup.pdf>]
+
+LaTeX Warning: Reference `fig:io' on page 24 undefined on input line 93.
+
+
+LaTeX Warning: Reference `fig:io' on page 24 undefined on input line 93.
+
+
+LaTeX Warning: Reference `fig:io' on page 24 undefined on input line 93.
+
+
+LaTeX Warning: Reference `eq:amdahl' on page 24 undefined on input line 102.
+
+) (./Conclusions.tex [24 <./fig/io.pdf>] [25] [26] [27]
+Underfull \hbox (badness 1005) in paragraph at lines 21--22
+[]\T2A/cmr/m/n/14.4 ПК-1. Спо^^?со^^?бен про^^?во^^?дить на^^?учно-^^?иссле^^?д
+о^^?ва^^?тель^^?ские и опытно-^^?кон^^?
+)
+
+LaTeX Warning: Empty bibliography on input line 94.
+
+(./Progress.tex [28] [29]
+Overfull \hbox (3.6327pt too wide) in paragraph at lines 42--42
+[] 
+) [30] (./Thesis.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `Thesis.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+
+Package biblatex Warning: Please (re)run Biber on the file:
+(biblatex)                Thesis
+(biblatex)                and rerun LaTeX afterwards.
+
+ )
+(\end occurred when \ifx on line 2 was incomplete)
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/te
+xmf/fonts/type1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/publ
+ic/cm-super/sfbx2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000
+.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/tex
+mf/fonts/type1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/type1/publi
+c/cm-super/sfrm2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sftt1440.
+pfb>
+Output written on Thesis.pdf (30 pages, 340979 bytes).
+Transcript written on Thesis.log.
+Latexmk: Missing bbl file 'Thesis.bbl' in following:
+ No file Thesis.bbl.
+Latexmk: Missing input file 'Thesis.toc' (or dependence on it) from following:
+  No file Thesis.toc.
+Latexmk: Important warning:
+  (\end occurred when \ifx on line 2 was incomplete) 
+Latexmk: Getting log file 'Thesis.log'
+Latexmk: Examining 'Thesis.fls'
+Latexmk: Examining 'Thesis.log'
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to 'Thesis.pdf'
+Latexmk: Bibliography file(s) from .bcf file:
+  Bib.bib
+Latexmk: applying rule 'biber Thesis'...
+Rule 'biber Thesis':  Reasons for rerun
+Category 'other':
+  Rerun of 'biber Thesis' forced or previously required:
+    Reason or flag: 'Initial set up of rule'
+
+------------
+Run number 1 of rule 'biber Thesis'
+------------
+------------
+Running 'biber  "Thesis.bcf"'
+------------
+INFO - This is Biber 2.19
+INFO - Logfile is 'Thesis.blg'
+INFO - Reading 'Thesis.bcf'
+INFO - Found 16 citekeys in bib section 0
+INFO - Processing section 0
+INFO - Looking for bibtex file 'Bib.bib' for section 0
+INFO - LaTeX decoding ...
+INFO - Found BibTeX data source 'Bib.bib'
+INFO - Overriding locale 'ru-RU' defaults 'variable = shifted' with 'variable = non-ignorable'
+INFO - Overriding locale 'ru-RU' defaults 'normalization = NFD' with 'normalization = prenormalized'
+INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'ru-RU'
+INFO - No sort tailoring available for locale 'ru-RU'
+INFO - Writing 'Thesis.bbl' with encoding 'UTF-8'
+INFO - Output to Thesis.bbl
+Latexmk: Found biber source file(s) [Bib.bib, Thesis.bcf]
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  Thesis.aux
+  Thesis.bbl
+  Thesis.out
+  Thesis.toc
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex -interaction=nonstopmode  -recorder  "Thesis.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Thesis.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(./disser.cls
+Document Class: disser 2017/03/03 1.4.1 Document class for dissertations
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/extsizes/size14.clo)
+(/usr/share/texlive/texmf-dist/tex/latex/base/exscale.sty) (./titledefs.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/cmap/cmap.sty)) (./VolSU.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)<<t2a.cmap>>)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+(/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/makecell/makecell.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-dm.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.dbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.dbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-compat.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-natbib.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-standard.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.cbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/numeric-comp.cbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.sty
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.def)
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+)
+
+LaTeX Warning: Unused global option(s):
+    [substylefile].
+
+(./Thesis.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(./Thesis.out) (./Thesis.out)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/russian-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/english-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx))
+(./Thesis.bbl) (./Title.tex)<<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-
+super-t2a.enc}] (./Thesis.toc [2] [3]) [4] (./Intro.tex
+Underfull \hbox (badness 3199) in paragraph at lines 10--16
+[]\T2A/cmr/m/n/14.4 В преды^^?ду^^?щем се^^?мест^^?ре был раз^^?ра^^?бо^^?тан п
+ро^^?грамм^^?ный ком^^?плекс
+[5]
+Underfull \hbox (badness 1852) in paragraph at lines 24--26
+[]\T2A/cmr/m/n/14.4 Целью ра^^?бо^^?ты яв^^?ля^^?ет^^?ся раз^^?ра^^?бот^^?ка и 
+ис^^?сле^^?до^^?ва^^?ние па^^?рал^^?лель^^?ной
+) (./Chapter1.tex [6] [7] [8]
+Underfull \hbox (badness 5217) in paragraph at lines 57--61
+[]\T2A/cmr/m/n/14.4 В про^^?грам^^?ме $\OT1/cmr/m/n/14.4 ^^A\OML/cmm/m/it/14.4 
+t$ \T2A/cmr/m/n/14.4 под^^?би^^?ра^^?ет^^?ся ав^^?то^^?ма^^?ти^^?че^^?ски, так 
+что^^?бы ле^^?вая
+[9] [10] [11] [12]) (./Chapter2.tex [13]
+Underfull \hbox (badness 10000) in paragraph at lines 23--27
+[]\T2A/cmr/m/n/14.4 Температурное по^^?ле хра^^?нит^^?ся в од^^?но^^?мер^^?ном 
+мас^^?си^^?ве
+
+Underfull \hbox (badness 1960) in paragraph at lines 23--27
+\T2A/cmr/m/n/14.4 ѕstd::vector<double>ї дли^^?ны $\OML/cmm/m/it/14.4 N[]N[]N[]$
+\T2A/cmr/m/n/14.4 . Уз^^?лу с ин^^?дек^^?са^^?ми $\OT1/cmr/m/n/14.4 (\OML/cmm/m
+/it/14.4 i; j; k\OT1/cmr/m/n/14.4 )$ \T2A/cmr/m/n/14.4 со^^?от^^?
+[14] [15] [16] [17{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+
+Underfull \hbox (badness 1365) in paragraph at lines 107--112
+[]\T2A/cmr/m/n/14.4 Для под^^?го^^?тов^^?ки ре^^?зуль^^?та^^?тов к от^^?чј^^?ту
+ на Python на^^?пи^^?сан мо^^?дуль
+[18]) (./Chapter3.tex [19] [20] [21 <./fig/validation.pdf>] [22]
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd) [23] [24]
+[25 <./fig/fig_speedup.pdf>]) (./Conclusions.tex [26 <./fig/io.pdf>] [27]
+[28] [29]
+Underfull \hbox (badness 1005) in paragraph at lines 21--22
+[]\T2A/cmr/m/n/14.4 ПК-1. Спо^^?со^^?бен про^^?во^^?дить на^^?учно-^^?иссле^^?д
+о^^?ва^^?тель^^?ские и опытно-^^?кон^^?
+) [30]<<ot1tt.cmap>> [31] (./Progress.tex [32] [33]
+Overfull \hbox (3.6327pt too wide) in paragraph at lines 42--42
+[] 
+) [34] (./Thesis.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `Thesis.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+
+Package biblatex Warning: Please rerun LaTeX.
+
+ )
+(\end occurred when \ifx on line 2 was incomplete)
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/
+share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fonts/ty
+pe1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/public/cm-super/
+sfbx2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/s
+hare/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texmf/fonts/typ
+e1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/type1/public/cm-super/s
+frm2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1440.pfb></usr/sh
+are/texmf/fonts/type1/public/cm-super/sftt1440.pfb>
+Output written on Thesis.pdf (34 pages, 398533 bytes).
+Transcript written on Thesis.log.
+Latexmk: Important warning:
+  (\end occurred when \ifx on line 2 was incomplete) 
+Latexmk: Getting log file 'Thesis.log'
+Latexmk: Examining 'Thesis.fls'
+Latexmk: Examining 'Thesis.log'
+Latexmk: Found input bbl file 'Thesis.bbl'
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to 'Thesis.pdf'
+Latexmk: Bibliography file(s) from .bcf file:
+  Bib.bib
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  Thesis.aux
+  Thesis.out
+  Thesis.run.xml
+  Thesis.toc
+
+------------
+Run number 3 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex -interaction=nonstopmode  -recorder  "Thesis.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Thesis.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(./disser.cls
+Document Class: disser 2017/03/03 1.4.1 Document class for dissertations
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/extsizes/size14.clo)
+(/usr/share/texlive/texmf-dist/tex/latex/base/exscale.sty) (./titledefs.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/cmap/cmap.sty)) (./VolSU.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)<<t2a.cmap>>)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+(/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/makecell/makecell.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-dm.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.dbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.dbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-compat.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-natbib.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-standard.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.cbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/numeric-comp.cbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.sty
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.def)
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+)
+
+LaTeX Warning: Unused global option(s):
+    [substylefile].
+
+(./Thesis.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(./Thesis.out) (./Thesis.out)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/russian-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/english-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx))
+(./Thesis.bbl) (./Title.tex)<<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-
+super-t2a.enc}] (./Thesis.toc [2] [3]) [4] (./Intro.tex
+Underfull \hbox (badness 3199) in paragraph at lines 10--16
+[]\T2A/cmr/m/n/14.4 В преды^^?ду^^?щем се^^?мест^^?ре был раз^^?ра^^?бо^^?тан п
+ро^^?грамм^^?ный ком^^?плекс
+[5]
+Underfull \hbox (badness 1852) in paragraph at lines 24--26
+[]\T2A/cmr/m/n/14.4 Целью ра^^?бо^^?ты яв^^?ля^^?ет^^?ся раз^^?ра^^?бот^^?ка и 
+ис^^?сле^^?до^^?ва^^?ние па^^?рал^^?лель^^?ной
+) (./Chapter1.tex [6] [7] [8]
+Underfull \hbox (badness 5217) in paragraph at lines 57--61
+[]\T2A/cmr/m/n/14.4 В про^^?грам^^?ме $\OT1/cmr/m/n/14.4 ^^A\OML/cmm/m/it/14.4 
+t$ \T2A/cmr/m/n/14.4 под^^?би^^?ра^^?ет^^?ся ав^^?то^^?ма^^?ти^^?че^^?ски, так 
+что^^?бы ле^^?вая
+[9] [10] [11] [12]) (./Chapter2.tex [13]
+Underfull \hbox (badness 10000) in paragraph at lines 23--27
+[]\T2A/cmr/m/n/14.4 Температурное по^^?ле хра^^?нит^^?ся в од^^?но^^?мер^^?ном 
+мас^^?си^^?ве
+
+Underfull \hbox (badness 1960) in paragraph at lines 23--27
+\T2A/cmr/m/n/14.4 ѕstd::vector<double>ї дли^^?ны $\OML/cmm/m/it/14.4 N[]N[]N[]$
+\T2A/cmr/m/n/14.4 . Уз^^?лу с ин^^?дек^^?са^^?ми $\OT1/cmr/m/n/14.4 (\OML/cmm/m
+/it/14.4 i; j; k\OT1/cmr/m/n/14.4 )$ \T2A/cmr/m/n/14.4 со^^?от^^?
+[14] [15] [16] [17{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+
+Underfull \hbox (badness 1365) in paragraph at lines 107--112
+[]\T2A/cmr/m/n/14.4 Для под^^?го^^?тов^^?ки ре^^?зуль^^?та^^?тов к от^^?чј^^?ту
+ на Python на^^?пи^^?сан мо^^?дуль
+[18]) (./Chapter3.tex [19] [20] [21 <./fig/validation.pdf>] [22]
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd) [23] [24]
+[25 <./fig/fig_speedup.pdf>]) (./Conclusions.tex [26 <./fig/io.pdf>] [27]
+[28] [29]
+Underfull \hbox (badness 1005) in paragraph at lines 21--22
+[]\T2A/cmr/m/n/14.4 ПК-1. Спо^^?со^^?бен про^^?во^^?дить на^^?учно-^^?иссле^^?д
+о^^?ва^^?тель^^?ские и опытно-^^?кон^^?
+) [30]<<ot1tt.cmap>> [31] (./Progress.tex [32] [33]
+Overfull \hbox (3.6327pt too wide) in paragraph at lines 42--42
+[] 
+) [34] (./Thesis.aux) )
+(\end occurred when \ifx on line 2 was incomplete)
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/
+share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fonts/ty
+pe1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/public/cm-super/
+sfbx2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/s
+hare/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texmf/fonts/typ
+e1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/type1/public/cm-super/s
+frm2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1440.pfb></usr/sh
+are/texmf/fonts/type1/public/cm-super/sftt1440.pfb>
+Output written on Thesis.pdf (34 pages, 398687 bytes).
+Transcript written on Thesis.log.
+Latexmk: Important warning:
+  (\end occurred when \ifx on line 2 was incomplete) 
+Latexmk: Getting log file 'Thesis.log'
+Latexmk: Examining 'Thesis.fls'
+Latexmk: Examining 'Thesis.log'
+Latexmk: Found input bbl file 'Thesis.bbl'
+Latexmk: Log file says output to 'Thesis.pdf'
+Latexmk: Bibliography file(s) from .bcf file:
+  Bib.bib
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  Thesis.run.xml
+
+------------
+Run number 4 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex -interaction=nonstopmode  -recorder  "Thesis.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Thesis.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(./disser.cls
+Document Class: disser 2017/03/03 1.4.1 Document class for dissertations
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/extsizes/size14.clo)
+(/usr/share/texlive/texmf-dist/tex/latex/base/exscale.sty) (./titledefs.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/cmap/cmap.sty)) (./VolSU.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)<<t2a.cmap>>)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+(/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/makecell/makecell.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.sty
+(/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-dm.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.dbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.dbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-compat.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-natbib.def)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-standard.bbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/biblatex-gost.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/gost-numeric.cbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/numeric-comp.cbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.sty
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.def)
+(/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+)
+
+LaTeX Warning: Unused global option(s):
+    [substylefile].
+
+(./Thesis.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(./Thesis.out) (./Thesis.out)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/russian-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/russian.lbx))
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex-gost/english-gost.lbx
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx))
+(./Thesis.bbl) (./Title.tex)<<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-
+super-t2a.enc}] (./Thesis.toc [2] [3]) [4] (./Intro.tex
+Underfull \hbox (badness 3199) in paragraph at lines 10--16
+[]\T2A/cmr/m/n/14.4 В преды^^?ду^^?щем се^^?мест^^?ре был раз^^?ра^^?бо^^?тан п
+ро^^?грамм^^?ный ком^^?плекс
+[5]
+Underfull \hbox (badness 1852) in paragraph at lines 24--26
+[]\T2A/cmr/m/n/14.4 Целью ра^^?бо^^?ты яв^^?ля^^?ет^^?ся раз^^?ра^^?бот^^?ка и 
+ис^^?сле^^?до^^?ва^^?ние па^^?рал^^?лель^^?ной
+) (./Chapter1.tex [6] [7] [8]
+Underfull \hbox (badness 5217) in paragraph at lines 57--61
+[]\T2A/cmr/m/n/14.4 В про^^?грам^^?ме $\OT1/cmr/m/n/14.4 ^^A\OML/cmm/m/it/14.4 
+t$ \T2A/cmr/m/n/14.4 под^^?би^^?ра^^?ет^^?ся ав^^?то^^?ма^^?ти^^?че^^?ски, так 
+что^^?бы ле^^?вая
+[9] [10] [11] [12]) (./Chapter2.tex [13]
+Underfull \hbox (badness 10000) in paragraph at lines 23--27
+[]\T2A/cmr/m/n/14.4 Температурное по^^?ле хра^^?нит^^?ся в од^^?но^^?мер^^?ном 
+мас^^?си^^?ве
+
+Underfull \hbox (badness 1960) in paragraph at lines 23--27
+\T2A/cmr/m/n/14.4 ѕstd::vector<double>ї дли^^?ны $\OML/cmm/m/it/14.4 N[]N[]N[]$
+\T2A/cmr/m/n/14.4 . Уз^^?лу с ин^^?дек^^?са^^?ми $\OT1/cmr/m/n/14.4 (\OML/cmm/m
+/it/14.4 i; j; k\OT1/cmr/m/n/14.4 )$ \T2A/cmr/m/n/14.4 со^^?от^^?
+[14] [15] [16] [17{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+
+Underfull \hbox (badness 1365) in paragraph at lines 107--112
+[]\T2A/cmr/m/n/14.4 Для под^^?го^^?тов^^?ки ре^^?зуль^^?та^^?тов к от^^?чј^^?ту
+ на Python на^^?пи^^?сан мо^^?дуль
+[18]) (./Chapter3.tex [19] [20] [21 <./fig/validation.pdf>] [22]
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd) [23] [24]
+[25 <./fig/fig_speedup.pdf>]) (./Conclusions.tex [26 <./fig/io.pdf>] [27]
+[28] [29]
+Underfull \hbox (badness 1005) in paragraph at lines 21--22
+[]\T2A/cmr/m/n/14.4 ПК-1. Спо^^?со^^?бен про^^?во^^?дить на^^?учно-^^?иссле^^?д
+о^^?ва^^?тель^^?ские и опытно-^^?кон^^?
+) [30]<<ot1tt.cmap>> [31] (./Progress.tex [32] [33]
+Overfull \hbox (3.6327pt too wide) in paragraph at lines 42--42
+[] 
+) [34] (./Thesis.aux) )
+(\end occurred when \ifx on line 2 was incomplete)
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/
+share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fonts/ty
+pe1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/public/cm-super/
+sfbx2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/s
+hare/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texmf/fonts/typ
+e1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/type1/public/cm-super/s
+frm2074.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1440.pfb></usr/sh
+are/texmf/fonts/type1/public/cm-super/sftt1440.pfb>
+Output written on Thesis.pdf (34 pages, 398687 bytes).
+Transcript written on Thesis.log.
+Latexmk: Important warning:
+  (\end occurred when \ifx on line 2 was incomplete) 
+Latexmk: Getting log file 'Thesis.log'
+Latexmk: Examining 'Thesis.fls'
+Latexmk: Examining 'Thesis.log'
+Latexmk: Found input bbl file 'Thesis.bbl'
+Latexmk: Log file says output to 'Thesis.pdf'
+Latexmk: Bibliography file(s) from .bcf file:
+  Bib.bib
+Latexmk: All targets (Thesis.pdf) are up-to-date
+

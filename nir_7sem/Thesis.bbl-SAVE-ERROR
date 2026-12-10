@@ -1,0 +1,546 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{krainov2016}{book}{}
+      \name{author}{1}{}{%
+        {{hash=7409f4d65fc4849158a0cb31c661907f}{%
+           family={Крайнов},
+           familyi={К\bibinitperiod},
+           given={Алексей\bibnamedelima Юрьевич},
+           giveni={А\bibinitperiod\bibinitdelim Ю\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Томский государственный университет}%
+      }
+      \strng{namehash}{7409f4d65fc4849158a0cb31c661907f}
+      \strng{fullhash}{7409f4d65fc4849158a0cb31c661907f}
+      \strng{bibnamehash}{7409f4d65fc4849158a0cb31c661907f}
+      \strng{authorbibnamehash}{7409f4d65fc4849158a0cb31c661907f}
+      \strng{authornamehash}{7409f4d65fc4849158a0cb31c661907f}
+      \strng{authorfullhash}{7409f4d65fc4849158a0cb31c661907f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{russian}
+      \field{note}{Учебное пособие}
+      \field{pagetotal}{48}
+      \field{title}{Основы теплопередачи. Теплопередача через слой вещества}
+      \field{year}{2016}
+    \endentry
+    \entry{chichko2013mathematical}{article}{useauthor=false}
+      \name{author}{6}{}{%
+        {{hash=f0f6ca57369f21c04eb073dff241eca9}{%
+           family={Чичко},
+           familyi={Ч\bibinitperiod},
+           given={А.\bibnamedelimi Н.},
+           giveni={А\bibinitperiod\bibinitdelim Н\bibinitperiod}}}%
+        {{hash=7cea308b76ca3c7812e3d1cc04e73c72}{%
+           family={Лихоузов},
+           familyi={Л\bibinitperiod},
+           given={С.\bibnamedelimi Г.},
+           giveni={С\bibinitperiod\bibinitdelim Г\bibinitperiod}}}%
+        {{hash=20c1fd21e5e80c246ab36974c30b5c38}{%
+           family={Соболев},
+           familyi={С\bibinitperiod},
+           given={В.\bibnamedelimi Ф.},
+           giveni={В\bibinitperiod\bibinitdelim Ф\bibinitperiod}}}%
+        {{hash=fabd4b9694b2aa70a2749839dbc10e95}{%
+           family={Сачек},
+           familyi={С\bibinitperiod},
+           given={О.\bibnamedelimi А.},
+           giveni={О\bibinitperiod\bibinitdelim А\bibinitperiod}}}%
+        {{hash=81e7536a987d27f57ea995d83142c370}{%
+           family={Матюшинец},
+           familyi={М\bibinitperiod},
+           given={Т.\bibnamedelimi В.},
+           giveni={Т\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+        {{hash=eec2dc2a3e5185c32db77bed4d56d910}{%
+           family={Чичко},
+           familyi={Ч\bibinitperiod},
+           given={О.\bibnamedelimi И.},
+           giveni={О\bibinitperiod\bibinitdelim И\bibinitperiod}}}%
+      }
+      \strng{authorbibnamehash}{d740f3fda6e882ccdfd260e74fae13db}
+      \strng{authornamehash}{d740f3fda6e882ccdfd260e74fae13db}
+      \strng{authorfullhash}{5c62691839b8b6e13c16ecaa875a6a40}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Литьё и металлургия}
+      \field{langid}{russian}
+      \field{title}{Математическое моделирование усадочных процессов стали на основе уравнений Навье-Стокса и Фурье-Кирхгофа}
+      \field{year}{2013}
+      \field{number}{1 (69)}
+      \range{number}{-1}
+      \field{pages}{14\bibrangedash 21}
+      \range{pages}{8}
+    \endentry
+    \entry{kolgan1975finite}{article}{}
+      \name{author}{1}{}{%
+        {{hash=9047b666f4b72179662113c9adaa40c5}{%
+           family={Колган},
+           familyi={К\bibinitperiod},
+           given={В.\bibnamedelimi П.},
+           giveni={В\bibinitperiod\bibinitdelim П\bibinitperiod}}}%
+      }
+      \strng{namehash}{9047b666f4b72179662113c9adaa40c5}
+      \strng{fullhash}{9047b666f4b72179662113c9adaa40c5}
+      \strng{bibnamehash}{9047b666f4b72179662113c9adaa40c5}
+      \strng{authorbibnamehash}{9047b666f4b72179662113c9adaa40c5}
+      \strng{authornamehash}{9047b666f4b72179662113c9adaa40c5}
+      \strng{authorfullhash}{9047b666f4b72179662113c9adaa40c5}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{6}
+      \field{journaltitle}{Ученые записки ЦАГИ}
+      \field{langid}{russian}
+      \field{title}{Конечно-разностная схема для расчета двухмерных разрывных решений нестационарной газовой динамики}
+      \field{year}{1975}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{9\bibrangedash 14}
+      \range{pages}{6}
+      \field{volume}{6}
+      \range{volume}{1}
+    \endentry
+    \entry{stroustrup1986overview}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{hash=4975813514faee20fb6fcdb39a08af6f}{%
+           family={Stroustrup},
+           familyi={S\bibinitperiod},
+           given={Bjarne},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{4975813514faee20fb6fcdb39a08af6f}
+      \strng{fullhash}{4975813514faee20fb6fcdb39a08af6f}
+      \strng{bibnamehash}{4975813514faee20fb6fcdb39a08af6f}
+      \strng{authorbibnamehash}{4975813514faee20fb6fcdb39a08af6f}
+      \strng{authornamehash}{4975813514faee20fb6fcdb39a08af6f}
+      \strng{authorfullhash}{4975813514faee20fb6fcdb39a08af6f}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 1986 SIGPLAN workshop on Object-oriented programming}
+      \field{langid}{english}
+      \field{title}{An overview of C++}
+      \field{year}{1986}
+      \field{pages}{7\bibrangedash 18}
+      \range{pages}{12}
+    \endentry
+    \entry{python2021python}{article}{}
+      \name{author}{1}{}{%
+        {{hash=c7b5508dc5e59a2846d22617276cc27c}{%
+           family={{Python Software Foundation}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{bibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorbibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authornamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{24}
+      \field{journaltitle}{Python Releases for Windows}
+      \field{langid}{english}
+      \field{title}{Python 3.9.7 documentation}
+      \field{year}{2021}
+      \field{pages}{1\bibrangedash 1571}
+      \range{pages}{1571}
+      \field{volume}{24}
+      \range{volume}{1}
+    \endentry
+    \entry{dagum1998openmp}{article}{}
+      \name{author}{2}{}{%
+        {{hash=5a3afed8356b91cb7461d327b71fd665}{%
+           family={Dagum},
+           familyi={D\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=3311f850582a1d00feec2ef4ff7b183a}{%
+           family={Menon},
+           familyi={M\bibinitperiod},
+           given={Ramesh},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{bf97b7886665f4e63fa65024a4dd2da2}
+      \strng{fullhash}{bf97b7886665f4e63fa65024a4dd2da2}
+      \strng{bibnamehash}{bf97b7886665f4e63fa65024a4dd2da2}
+      \strng{authorbibnamehash}{bf97b7886665f4e63fa65024a4dd2da2}
+      \strng{authornamehash}{bf97b7886665f4e63fa65024a4dd2da2}
+      \strng{authorfullhash}{bf97b7886665f4e63fa65024a4dd2da2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{5}
+      \field{journaltitle}{IEEE Computational Science and Engineering}
+      \field{langid}{english}
+      \field{title}{OpenMP: an industry standard API for shared-memory programming}
+      \field{year}{1998}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{46\bibrangedash 55}
+      \range{pages}{10}
+      \field{volume}{5}
+      \range{volume}{1}
+      \verb{doi}
+      \verb 10.1109/99.660313
+      \endverb
+    \endentry
+    \entry{chandra2001parallel}{book}{useauthor=false}
+      \name{author}{6}{}{%
+        {{hash=b293794d24801797d9291adf904a1591}{%
+           family={Chandra},
+           familyi={C\bibinitperiod},
+           given={Rohit},
+           giveni={R\bibinitperiod}}}%
+        {{hash=17092a329e9315c8af71cfb600f31667}{%
+           family={Dagum},
+           familyi={D\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=967d2ce8715845fd0f4fadc9a1fee460}{%
+           family={Kohr},
+           familyi={K\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=29dc2de83ee94dd2a68bea93363e64e5}{%
+           family={Maydan},
+           familyi={M\bibinitperiod},
+           given={Dror},
+           giveni={D\bibinitperiod}}}%
+        {{hash=7e2616de350332cf1867723a893a290f}{%
+           family={McDonald},
+           familyi={M\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+        {{hash=3311f850582a1d00feec2ef4ff7b183a}{%
+           family={Menon},
+           familyi={M\bibinitperiod},
+           given={Ramesh},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {San Francisco, CA}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier Science}%
+      }
+      \strng{authorbibnamehash}{87d4faa3e030962d732987765181511c}
+      \strng{authornamehash}{87d4faa3e030962d732987765181511c}
+      \strng{authorfullhash}{4e88e6e885ad7d8a281e289b13f0a87f}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9781558606715}
+      \field{langid}{english}
+      \field{series}{High performance computing}
+      \field{title}{Parallel Programming in OpenMP}
+      \field{year}{2001}
+      \field{pages}{230}
+      \range{pages}{1}
+    \endentry
+    \entry{сергиенко2004исследование}{article}{}
+      \name{author}{1}{}{%
+        {{hash=0cf799c369b8db0d33cd7ecc630ea97a}{%
+           family={Сергиенко},
+           familyi={С\bibinitperiod},
+           given={Людмила\bibnamedelima Семеновна},
+           giveni={Л\bibinitperiod\bibinitdelim С\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Федеральное государственное бюджетное образовательное учреждение высшего~…}%
+      }
+      \strng{namehash}{0cf799c369b8db0d33cd7ecc630ea97a}
+      \strng{fullhash}{0cf799c369b8db0d33cd7ecc630ea97a}
+      \strng{bibnamehash}{0cf799c369b8db0d33cd7ecc630ea97a}
+      \strng{authorbibnamehash}{0cf799c369b8db0d33cd7ecc630ea97a}
+      \strng{authornamehash}{0cf799c369b8db0d33cd7ecc630ea97a}
+      \strng{authorfullhash}{0cf799c369b8db0d33cd7ecc630ea97a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{iPolytech Journal}
+      \field{title}{Исследование системы, обобщающей классическое уравнение теплопередачи}
+      \field{year}{2004}
+      \field{number}{3 (19)}
+      \range{number}{-1}
+      \field{pages}{142\bibrangedash 148}
+      \range{pages}{7}
+    \endentry
+    \entry{vlasov2004research}{article}{}
+      \name{author}{1}{}{%
+        {{hash=434f30bc4c4ca5c6cf119f3c0da83b96}{%
+           family={Власов},
+           familyi={В\bibinitperiod},
+           given={Анатолий\bibnamedelima Борисович},
+           giveni={А\bibinitperiod\bibinitdelim Б\bibinitperiod}}}%
+      }
+      \strng{namehash}{434f30bc4c4ca5c6cf119f3c0da83b96}
+      \strng{fullhash}{434f30bc4c4ca5c6cf119f3c0da83b96}
+      \strng{bibnamehash}{434f30bc4c4ca5c6cf119f3c0da83b96}
+      \strng{authorbibnamehash}{434f30bc4c4ca5c6cf119f3c0da83b96}
+      \strng{authornamehash}{434f30bc4c4ca5c6cf119f3c0da83b96}
+      \strng{authorfullhash}{434f30bc4c4ca5c6cf119f3c0da83b96}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{4}
+      \field{journaltitle}{Известия Российского государственного педагогического университета им. А. И. Герцена}
+      \field{langid}{russian}
+      \field{title}{Исследование коэффициента температуропроводности электроизоляционных материалов с помощью тепловизора}
+      \field{year}{2004}
+      \field{number}{8}
+      \range{number}{1}
+      \field{pages}{162\bibrangedash 167}
+      \range{pages}{6}
+      \field{volume}{4}
+      \range{volume}{1}
+    \endentry
+    \entry{luo2010effect}{article}{}
+      \name{author}{3}{}{%
+        {{hash=a26adf98bd9ac5529909b14a9ff138ca}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={C},
+           giveni={C\bibinitperiod}}}%
+        {{hash=c4f52d9b2c3baf053de44e47e24f5e77}{%
+           family={Moghtaderi},
+           familyi={M\bibinitperiod},
+           given={B},
+           giveni={B\bibinitperiod}}}%
+        {{hash=ceb0697ccee55198062c52707c27fc29}{%
+           family={Page},
+           familyi={P\bibinitperiod},
+           given={A},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{e655cadd107672d28efcbf219f03ac12}
+      \strng{fullhash}{e655cadd107672d28efcbf219f03ac12}
+      \strng{bibnamehash}{e655cadd107672d28efcbf219f03ac12}
+      \strng{authorbibnamehash}{e655cadd107672d28efcbf219f03ac12}
+      \strng{authornamehash}{e655cadd107672d28efcbf219f03ac12}
+      \strng{authorfullhash}{e655cadd107672d28efcbf219f03ac12}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{30}
+      \field{journaltitle}{Applied Thermal Engineering}
+      \field{langid}{english}
+      \field{title}{Effect of ground boundary and initial conditions on the thermal performance of buildings}
+      \field{year}{2010}
+      \field{number}{16}
+      \range{number}{1}
+      \field{pages}{2602\bibrangedash 2609}
+      \range{pages}{8}
+      \field{volume}{30}
+      \range{volume}{1}
+    \endentry
+    \entry{дирихлерешении}{article}{}
+      \name{author}{2}{}{%
+        {{hash=7287e818ca1ca7d2cea3a9f861fb2951}{%
+           family={Алиев},
+           familyi={А\bibinitperiod},
+           given={Н.\bibnamedelimi А.},
+           giveni={Н\bibinitperiod\bibinitdelim А\bibinitperiod}}}%
+        {{hash=05e06f35d923598650e1003b5e41a43c}{%
+           family={Велиева},
+           familyi={В\bibinitperiod},
+           given={С.\bibnamedelimi Р.},
+           giveni={С\bibinitperiod\bibinitdelim Р\bibinitperiod}}}%
+      }
+      \strng{namehash}{ceb120a5aedb5638a26049767fc3edfd}
+      \strng{fullhash}{ceb120a5aedb5638a26049767fc3edfd}
+      \strng{bibnamehash}{ceb120a5aedb5638a26049767fc3edfd}
+      \strng{authorbibnamehash}{ceb120a5aedb5638a26049767fc3edfd}
+      \strng{authornamehash}{ceb120a5aedb5638a26049767fc3edfd}
+      \strng{authorfullhash}{ceb120a5aedb5638a26049767fc3edfd}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{33}
+      \field{journaltitle}{Вестник Дагестанского государственного университета. Серия 1: Естественные науки}
+      \field{title}{Смешанная задача для одного уравнения с частными производными четвертого порядка}
+      \field{year}{2018}
+      \field{number}{3}
+      \range{number}{1}
+      \field{pages}{62\bibrangedash 66}
+      \range{pages}{5}
+      \field{volume}{33}
+      \range{volume}{1}
+    \endentry
+    \entry{dubey2015stability}{article}{}
+      \name{author}{1}{}{%
+        {{hash=0f06c583219a6d6acc56cc3f1ef4a7c7}{%
+           family={Dubey},
+           familyi={D\bibinitperiod},
+           given={Ritesh\bibnamedelima Kumar},
+           giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{0f06c583219a6d6acc56cc3f1ef4a7c7}
+      \strng{fullhash}{0f06c583219a6d6acc56cc3f1ef4a7c7}
+      \strng{bibnamehash}{0f06c583219a6d6acc56cc3f1ef4a7c7}
+      \strng{authorbibnamehash}{0f06c583219a6d6acc56cc3f1ef4a7c7}
+      \strng{authornamehash}{0f06c583219a6d6acc56cc3f1ef4a7c7}
+      \strng{authorfullhash}{0f06c583219a6d6acc56cc3f1ef4a7c7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:1503.02629}
+      \field{langid}{english}
+      \field{title}{On the stability of Forward in Time and Centred in Space (FTCS) scheme for scalar hyperbolic equation}
+      \field{year}{2015}
+      \field{pages}{3\bibrangedash 5}
+      \range{pages}{3}
+    \endentry
+    \entry{antonov2009openmp}{book}{}
+      \name{author}{1}{}{%
+        {{hash=e0a120110d963d8bcba8d6ccd368fdf5}{%
+           family={Антонов},
+           familyi={А\bibinitperiod},
+           given={Александр\bibnamedelima Сергеевич},
+           giveni={А\bibinitperiod\bibinitdelim С\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Москва}%
+      }
+      \list{publisher}{1}{%
+        {Издательство Московского университета}%
+      }
+      \strng{namehash}{e0a120110d963d8bcba8d6ccd368fdf5}
+      \strng{fullhash}{e0a120110d963d8bcba8d6ccd368fdf5}
+      \strng{bibnamehash}{e0a120110d963d8bcba8d6ccd368fdf5}
+      \strng{authorbibnamehash}{e0a120110d963d8bcba8d6ccd368fdf5}
+      \strng{authornamehash}{e0a120110d963d8bcba8d6ccd368fdf5}
+      \strng{authorfullhash}{e0a120110d963d8bcba8d6ccd368fdf5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{russian}
+      \field{note}{Учебное пособие}
+      \field{pagetotal}{77}
+      \field{title}{Параллельное программирование с использованием технологии OpenMP}
+      \field{year}{2009}
+    \endentry
+    \entry{amdahl1967validity}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{hash=9d4382f1500ff84c4eca531179c994c7}{%
+           family={Amdahl},
+           familyi={A\bibinitperiod},
+           given={Gene\bibnamedelima M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{9d4382f1500ff84c4eca531179c994c7}
+      \strng{fullhash}{9d4382f1500ff84c4eca531179c994c7}
+      \strng{bibnamehash}{9d4382f1500ff84c4eca531179c994c7}
+      \strng{authorbibnamehash}{9d4382f1500ff84c4eca531179c994c7}
+      \strng{authornamehash}{9d4382f1500ff84c4eca531179c994c7}
+      \strng{authorfullhash}{9d4382f1500ff84c4eca531179c994c7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the April 18--20, 1967, Spring Joint Computer Conference (AFIPS '67)}
+      \field{langid}{english}
+      \field{title}{Validity of the single processor approach to achieving large scale computing capabilities}
+      \field{year}{1967}
+      \field{pages}{483\bibrangedash 485}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.1145/1465482.1465560
+      \endverb
+    \endentry
+    \entry{кудухов2014особенности}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{hash=990c84bc96a8a17b1df6431716d66770}{%
+           family={Кудухов},
+           familyi={К\bibinitperiod},
+           given={АН},
+           giveni={А\bibinitperiod}}}%
+      }
+      \strng{namehash}{990c84bc96a8a17b1df6431716d66770}
+      \strng{fullhash}{990c84bc96a8a17b1df6431716d66770}
+      \strng{bibnamehash}{990c84bc96a8a17b1df6431716d66770}
+      \strng{authorbibnamehash}{990c84bc96a8a17b1df6431716d66770}
+      \strng{authornamehash}{990c84bc96a8a17b1df6431716d66770}
+      \strng{authorfullhash}{990c84bc96a8a17b1df6431716d66770}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Наука, Техника, Инновации 2014}
+      \field{title}{Особенности кэширования данных в информационных системах}
+      \field{year}{2014}
+      \field{pages}{226\bibrangedash 232}
+      \range{pages}{7}
+    \endentry
+    \entry{bisong2019matplotlib}{incollection}{}
+      \name{author}{1}{}{%
+        {{hash=f691f6d1a1aeb9467c1a296b703df239}{%
+           family={Bisong},
+           familyi={B\bibinitperiod},
+           given={Ekaba},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{f691f6d1a1aeb9467c1a296b703df239}
+      \strng{fullhash}{f691f6d1a1aeb9467c1a296b703df239}
+      \strng{bibnamehash}{f691f6d1a1aeb9467c1a296b703df239}
+      \strng{authorbibnamehash}{f691f6d1a1aeb9467c1a296b703df239}
+      \strng{authornamehash}{f691f6d1a1aeb9467c1a296b703df239}
+      \strng{authorfullhash}{f691f6d1a1aeb9467c1a296b703df239}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Building machine learning and deep learning models on google cloud platform: A comprehensive guide for beginners}
+      \field{langid}{english}
+      \field{title}{Matplotlib and seaborn}
+      \field{year}{2019}
+      \field{pages}{151\bibrangedash 165}
+      \range{pages}{15}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

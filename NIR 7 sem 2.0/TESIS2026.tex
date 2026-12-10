@@ -1,0 +1,27 @@
+\documentclass[bachelor,
+               substylefile=VolSU.rtx]{disser}
+
+\input{PracticeSetup.tex}
+\normnoticehighlightfalse
+\input{Title.tex}
+
+\begin{document}
+
+\maketitle
+
+\renewcommand\contentsname{Содержание}
+\tableofcontents
+
+\strictmodeon
+
+\input{Intro.tex}
+\input{Chapter1.tex}
+\input{Chapter2.tex}
+\input{Chapter3.tex}
+\input{Conclusions.tex}
+
+\printbibliography[heading=bibintoc]
+
+
+
+\end{document}

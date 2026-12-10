@@ -1,0 +1,77 @@
+\usepackage[
+  a4paper, mag=1000,
+  left=3.0cm, right=1cm, top=2cm, bottom=2cm, headsep=0.7cm, footskip=1cm
+]{geometry}
+
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx,epsfig}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{needspace}
+\usepackage{color}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\usepackage[citestyle=gost-numeric,style=gost-numeric,natbib=true,urldate=long,sorting=none,autolang=other]{biblatex}
+\usepackage{csquotes}
+
+\pagestyle{footcenter}
+\chapterpagestyle{footcenter}
+\emergencystretch=5em
+\graphicspath{{fig/}}
+\addbibresource{Bib.bib}
+
+\definecolor{normnoticebg}{gray}{0.94}
+\newsavebox{\normnoticebox}
+\newlength{\normnoticeindent}
+\newif\ifnormnoticehighlight
+\normnoticehighlighttrue
+\newcommand{\normnotice}[2]{%
+  \par\addvspace{0.25\baselineskip}%
+  \begingroup
+  \setlength{\normnoticeindent}{\parindent}%
+  \ifnormnoticehighlight
+  \sbox{\normnoticebox}{%
+    \setlength{\fboxsep}{6pt}%
+    \colorbox{normnoticebg}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \setlength{\parindent}{\normnoticeindent}%
+        \if\relax\detokenize{#1}\relax\else
+          {\noindent\bfseries #1\par}\smallskip
+        \fi
+        \indent #2}}}%
+  \Needspace{\dimexpr\ht\normnoticebox+\dp\normnoticebox+\baselineskip\relax}%
+  \noindent\usebox{\normnoticebox}\par
+  \else
+    \if\relax\detokenize{#1}\relax\else
+      \noindent #1\par\nopagebreak
+    \fi
+    \indent #2\par
+  \fi
+  \endgroup
+  \addvspace{0.25\baselineskip}%
+}
+
+\let\ncOldEnumerate\enumerate
+\let\endncOldEnumerate\endenumerate
+\let\ncOldItemize\itemize
+\let\endncOldItemize\enditemize
+
+\newenvironment{practiceTasks}
+  {\begin{ncOldEnumerate}[label=\arabic*)]}
+  {\end{ncOldEnumerate}}
+
+\newcommand{\strictmodeon}{%
+  \renewenvironment{enumerate}
+    {\PackageError{normcontrol}{Нумерованные списки в основном тексте запрещены}{Для задач во введении используйте practiceTasks. В основной части перепишите фрагмент связным текстом.}}
+    {}%
+  \renewenvironment{itemize}
+    {\PackageError{normcontrol}{Маркированные списки в основном тексте запрещены}{Перепишите фрагмент связным текстом.}}
+    {}%
+  \renewcommand{\textbf}[1]{\PackageError{normcontrol}{Полужирное выделение в основном тексте запрещено}{Выделение оставлено только для заголовков.}##1}%
+  \renewcommand{\textit}[1]{\PackageError{normcontrol}{Курсивное выделение в основном тексте запрещено}{Перепишите текст без ручного выделения.}##1}%
+}
