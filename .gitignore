@@ -19,3 +19,6 @@ bench/
 # Python venv для build_linux.sh
 .venv/
 .venv-build/
+
+build/
+dist/
