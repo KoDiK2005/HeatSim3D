@@ -24,6 +24,26 @@ python report_plots.py --bench --threads 1 2 4 8 --nx 50 100 150 --num 3.7
 
 `heat3d` принимает `--threads N` (число потоков OpenMP) и пишет `output/params.csv`.
 
+Запуск
+------
+Готовая версия для Windows доступна в [релизе v2.0](https://github.com/KoDiK2005/HeatSim3D/releases/tag/v2.0):
+скачайте `HeatSim3D.exe` и запустите его.
+
+Для запуска из исходников на Windows установите зависимости и запустите GUI:
+
+```bash
+python -m pip install numpy pandas matplotlib
+python gui.py
+```
+
+В Linux для сборки нужны `g++`, `python3-venv` и `python3-tk`. Скрипт соберёт
+ядро и GUI в один файл:
+
+```bash
+./build_linux.sh
+./dist/HeatSim3D
+```
+
 Linux и Windows
 ---------------
 | | Linux | Windows |
