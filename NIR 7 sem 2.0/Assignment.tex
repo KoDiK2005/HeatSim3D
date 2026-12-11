@@ -1,12 +1,18 @@
 \documentclass[14pt,a4paper]{extarticle}
-\usepackage[left=3cm,right=1cm,top=2cm,bottom=2cm]{geometry}
+\usepackage[left=3cm,right=1cm,top=1.5cm,bottom=1.5cm]{geometry}
 \usepackage[T2A]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage[russian]{babel}
+\usepackage{enumitem}
 \pagestyle{empty}
 \pagenumbering{gobble}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{3mm}
+\setlength{\parskip}{1.5mm}
+\setlist[enumerate]{leftmargin=7mm,labelsep=2mm,itemsep=0mm,topsep=0mm,parsep=0mm,partopsep=0mm}
+\renewcommand{\baselinestretch}{0.95}
+\makeatletter
+\renewcommand{\bfdefault}{m}
+\makeatother
 \newcommand{\blankline}{\noindent\hrulefill\par}
 
 \begin{document}
@@ -15,44 +21,52 @@
 Кафедра информационных систем и компьютерного моделирования
 
 \medskip
-{\bfseries Лист задания на практику}
+Лист задания по производственной практике,\\
+научно-исследовательской работе
 \end{center}
 
-ФИО студента \hrulefill
+Студент: Богунь Марк Витальевич.
 
-Группа \hrulefill\quad Семестр \hrulefill
+Группа: ПРИб-231.\quad Семестр: 7.
 
-Вид практики \hrulefill
+Тема работы: «Параллельная OpenMP-версия программы для численного моделирования теплопередачи в сплошных средах».
 
-Тема работы \hrulefill
-\blankline
-\blankline
+Цель практики
 
-\textbf{Цель практики}
-\blankline
-\blankline
+Разработать и исследовать параллельную OpenMP-версию программного комплекса
+HeatSim3D для численного моделирования нестационарной теплопередачи в трёхмерных
+сплошных средах.
 
-\textbf{Задачи практики}
-\blankline
-\blankline
-\blankline
-\blankline
+Задачи практики
+\begin{enumerate}
+\item Изучить технологию OpenMP, показатели эффективности параллельной программы
+и особенности её применения для конечно-разностных алгоритмов.
+\item Разработать параллельную версию расчётного модуля HeatSim3D с управляемым
+числом потоков для компиляторов GCC, MinGW и Microsoft Visual C++.
+\item Проверить корректность расчётов и исследовать ускорение и эффективность
+параллельной версии на сетках разного размера.
+\end{enumerate}
 
-\textbf{Исходный список литературы}
-\blankline
-\blankline
-\blankline
-\blankline
+Исходный список литературы
+\begin{enumerate}
+\item Формалев В. Ф., Гарибян Б. А., Колесник С. А. Математическое моделирование
+теплопереноса в анизотропном затупленном клине в условиях теплообмена с окружающей
+средой // Вестник Самарского государственного технического университета.
+Серия: Физико-математические науки. --- 2026. --- Т. 30, №~3. --- С. 843--857.
+\item Kovács E., Nagy Á., Saleh M. A Set of New Stable, Explicit, Second Order Schemes
+for the Non-Stationary Heat Conduction Equation // Mathematics. --- 2021. ---
+Vol. 9, no. 18. --- 2284.
+\item Tverdyi D. A., Parovik R. I., Hayotov A. R., Boltaev A. K. Parallelization of a
+Numerical Algorithm for Solving the Cauchy Problem for a Nonlinear Differential
+Equation of Fractional Variable Order Using OpenMP Technology // Вестник
+КРАУНЦ. Физико-математические науки. --- 2023. --- Т. 43, №~2. ---
+С. 87--110.
+\end{enumerate}
 
-Цель, задачи и исходный список литературы формулирует ответственный за организацию практики. Дополнение и изменение списка литературы согласуются с ним. Итоговый список литературы отчета должен соответствовать таблице минимальных требований к его составу в шаблоне отчета. Согласование не отменяет эти требования.
-
-Ответственный за организацию практики
-
-ФИО \hrulefill
-
-Подпись \hrulefill\quad Дата \underline{\hspace{3cm}}
-
-Задание получил(а)
-
-Подпись студента \hrulefill\quad Дата \underline{\hspace{3cm}}
+\vfill
+\noindent
+\begin{tabular*}{\textwidth}{@{}p{0.55\textwidth}@{\hspace{5mm}}p{0.17\textwidth}@{\hspace{5mm}}p{0.18\textwidth}@{}}
+Ответственный за организацию практики & \hrulefill & Храпов С. С.\\[3mm]
+Задание получил(а) & \hrulefill & Богунь М. В.
+\end{tabular*}
 \end{document}
